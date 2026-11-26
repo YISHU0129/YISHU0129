@@ -1,16 +1,47 @@
-## Hi there 👋
+### 王添明 · 2027 届
 
-<!--
-**YISHU0129/YISHU0129** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+哈尔滨师范大学 · 地理信息科学
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 做过什么
+
+**72 组大模型空间任务对照测试** → [ai-geo-eval](https://github.com/YISHU0129/ai-geo-eval)
+
+8 类空间任务 × 3 种问法 × 3 个产品（文心一言 / 豆包 / DeepSeek）
+
+| 指标 | 结果 |
+|---|---|
+| 加权正确率 | 66.7% |
+| 检索类任务 | 72% ~ 100% |
+| 计算类任务 | 22% ~ 39% |
+| 单条最大偏差 | 161 km |
+| 自查错误档案 | 35 条（已公开） |
+
+> 结论：模型适合被用来「查」，不适合被用来「算」。
+> 而且它给错的答案一样精确到小数点后两位——用户看不出来。
+
+---
+
+### 这个仓库里有什么
+
+- 4 页评测报告（含界面改进原型）
+- 4 页 PRD：用「自洽性校验」拦截算错的坐标
+- 72 组原始判定数据，每行都带依据
+- 35 条我自己判错的地方，逐条写明原来是什么、改成什么
+- 两个能直接在浏览器里跑的离线工具
+
+---
+
+### 正在做
+
+- 把同一套评测方法延伸到 RAG 链路上
+
+---
+
+### 工具
+
+`ArcGIS`　`SQL`　`C#`　`Figma`　`Premiere`　`Office`
+
+---
+
